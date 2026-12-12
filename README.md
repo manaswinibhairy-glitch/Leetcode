@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1903-largest-odd-number-in-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1927-sum-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 ## String
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1903-largest-odd-number-in-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1927-sum-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Game Theory
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
