@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0607-sales-person) |
 | [0620-not-boring-movies](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1148-article-views-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1484-group-sold-products-by-the-date](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1484-group-sold-products-by-the-date) |
