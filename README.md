@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1927-sum-game) |
 | [3983-subsequence-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
