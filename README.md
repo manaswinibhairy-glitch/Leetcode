@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1901-find-a-peak-element-ii](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Geometry
 |  |
 | ------- |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/manaswinibhairy-glitch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Stack
 |  |
 | ------- |
